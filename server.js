@@ -43,6 +43,9 @@ app.post('/send-email', async (req, res) => {
 });
 
 // Serve static files (CSS, JS, images, favicon, etc.)
+// Serve everything inside /public at the site root, so /favicon.ico,
+// /favicon-32x32.png etc. resolve correctly (they live in public/ on disk).
+app.use(express.static(path.join(__dirname, 'public')));
 app.use(express.static(__dirname));
 
 // ✅ FIXED: Catch-all route for SPA (using `app.use` instead of `app.get('*')`)
