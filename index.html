@@ -1,0 +1,2703 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ============ SEO META TAGS ============ -->
+    <title>Catalyst Resume — Build an ATS-Friendly Resume Recruiters Can't Ignore</title>
+    <meta name="description" content="Create a professional, ATS-optimized resume in minutes with 30+ recruiter-tested templates. Free PDF download — no sign-up required. Start building your perfect resume today." />
+    <meta name="keywords" content="resume builder, ATS friendly resume, professional resume templates, free resume maker, CV builder, job application, recruiter resume, PDF resume download" />
+    <meta name="author" content="Catalyst Resume" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://catalystresume.vercel.app/" />
+
+    <!-- ============ OPEN GRAPH / SOCIAL META TAGS ============ -->
+    <meta property="og:title" content="Catalyst Resume — Build an ATS-Friendly Resume Recruiters Can't Ignore" />
+    <meta property="og:description" content="Create a professional, ATS-optimized resume in minutes with 30+ recruiter-tested templates. Free PDF download — no sign-up required." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://catalystresume.vercel.app/" />
+    <meta property="og:image" content="https://catalystresume.vercel.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="Catalyst Resume" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Catalyst Resume — Build an ATS-Friendly Resume Recruiters Can't Ignore" />
+    <meta name="twitter:description" content="Create a professional, ATS-optimized resume in minutes with 30+ recruiter-tested templates. Free PDF download — no sign-up required." />
+    <meta name="twitter:image" content="https://catalystresume.vercel.app/og-image.png" />
+
+    <!-- ============ FAVICON & ICONS ============ -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <meta name="theme-color" content="#10192E" />
+
+    <!-- ============ STRUCTURED DATA (JSON-LD) ============ -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": "Catalyst Resume",
+            "description": "Create professional, ATS-optimized resumes with 30+ recruiter-tested templates. Free PDF download.",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "All",
+            "browserRequirements": "Requires modern browser",
+            "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+            },
+            "url": "https://catalystresume.vercel.app/",
+            "author": {
+                "@type": "Organization",
+                "name": "Catalyst Resume"
+            }
+        }
+    </script>
+
+    <!-- ============ FONTS ============ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+Pro:wght@400;600;700&family=Merriweather:wght@400;700&family=Playfair+Display:wght@500;600;700&family=Lora:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet" />
+
+    <!-- ============ EXTERNAL SCRIPTS ============ -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js">
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js">
+    </script>
+
+    <style>
+        /* ============ BRAND TOKENS ============ */
+        :root {
+            --ink: #10192E;
+            --ink-2: #182644;
+            --paper: #FAF8F4;
+            --paper-2: #F2EEE6;
+            --spark: #F0A202;
+            --spark-2: #FFC24B;
+            --ember: #E8543E;
+            --slate: #5B6472;
+            --charcoal: #1D2430;
+            --line: #E4E1D8;
+            --white: #ffffff;
+            --radius: 14px;
+            --radius-sm: 8px;
+            --font-display: 'Fraunces', Georgia, serif;
+            --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: 'IBM Plex Mono', monospace;
+            --shadow: 0 20px 60px -20px rgba(16, 25, 46, 0.25);
+            --shadow-sm: 0 8px 24px -12px rgba(16, 25, 46, 0.2);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: var(--font-body);
+            color: var(--charcoal);
+            background: var(--paper);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button {
+            font-family: inherit;
+            cursor: pointer;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: var(--font-display);
+            margin: 0;
+            line-height: 1.1;
+        }
+
+        p {
+            margin: 0;
+        }
+
+        .container {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 0 28px;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+
+        /* ============ NAV ============ */
+        .site-nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(250, 248, 244, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .site-nav .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 72px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: var(--font-display);
+            font-weight: 700;
+            font-size: 20px;
+            letter-spacing: -0.01em;
+            color: var(--ink);
+            cursor: pointer;
+        }
+
+        .brand-mark {
+            width: 30px;
+            height: 30px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, var(--spark), var(--ember));
+            position: relative;
+            flex: none;
+        }
+
+        .brand-mark::after {
+            content: '';
+            position: absolute;
+            inset: 8px;
+            border-radius: 3px;
+            background: var(--ink);
+            clip-path: polygon(45% 0, 100% 0, 35% 55%, 60% 55%, 15% 100%, 25% 45%, 0 45%);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .nav-links button {
+            background: none;
+            border: none;
+            padding: 9px 14px;
+            border-radius: 999px;
+            font-size: 14.5px;
+            font-weight: 500;
+            color: var(--slate);
+        }
+
+        .nav-links button:hover {
+            color: var(--ink);
+            background: var(--paper-2);
+        }
+
+        .nav-links button.active {
+            color: var(--ink);
+            background: var(--paper-2);
+        }
+
+        .nav-cta {
+            background: var(--ink);
+            color: var(--white) !important;
+            padding: 10px 18px !important;
+            border-radius: 999px;
+            font-weight: 600 !important;
+        }
+
+        .nav-cta:hover {
+            background: var(--ink-2) !important;
+            color: var(--white) !important;
+        }
+
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 22px;
+            color: var(--ink);
+        }
+
+        @media (max-width: 900px) {
+            .nav-links {
+                position: fixed;
+                top: 72px;
+                left: 0;
+                right: 0;
+                background: var(--paper);
+                flex-direction: column;
+                align-items: stretch;
+                padding: 10px 18px 18px;
+                border-bottom: 1px solid var(--line);
+                display: none;
+                gap: 2px;
+            }
+
+            .nav-links.open {
+                display: flex;
+            }
+
+            .nav-links button {
+                text-align: left;
+                width: 100%;
+            }
+
+            .nav-toggle {
+                display: block;
+            }
+        }
+
+        /* ============ PAGE VISIBILITY ============ */
+        .page {
+            display: none;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        /* ============ HERO ============ */
+        .hero {
+            padding: 88px 0 60px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-family: var(--font-mono);
+            font-size: 12.5px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--ember);
+            background: #fdf0e8;
+            border: 1px solid #f3d9c4;
+            padding: 6px 12px;
+            border-radius: 999px;
+            margin-bottom: 22px;
+        }
+
+        .eyebrow .dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--ember);
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 5.6vw, 64px);
+            max-width: 820px;
+            letter-spacing: -0.02em;
+            color: var(--ink);
+        }
+
+        .hero h1 em {
+            font-style: italic;
+            color: var(--ember);
+        }
+
+        .hero-sub {
+            max-width: 560px;
+            font-size: 18px;
+            line-height: 1.6;
+            color: var(--slate);
+            margin-top: 22px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 14px;
+            margin-top: 34px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 14px 26px;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 15px;
+            border: 1px solid transparent;
+            transition: transform .15s ease, box-shadow .15s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .btn-primary {
+            background: var(--ink);
+            color: var(--white);
+            box-shadow: 0 10px 30px -10px rgba(16, 25, 46, 0.4);
+        }
+
+        .btn-primary:hover {
+            background: var(--ink-2);
+        }
+
+        .btn-outline {
+            border-color: var(--line);
+            color: var(--ink);
+            background: var(--white);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--ink);
+        }
+
+        .btn-spark {
+            background: var(--spark);
+            color: var(--ink);
+        }
+
+        .btn-spark:hover {
+            background: var(--spark-2);
+        }
+
+        .btn-sm {
+            padding: 9px 16px;
+            font-size: 13.5px;
+        }
+
+        .btn-block {
+            width: 100%;
+            justify-content: center;
+        }
+
+        .btn[disabled] {
+            opacity: 0.45;
+            cursor: not-allowed;
+            transform: none !important;
+        }
+
+        /* reaction strip - signature element */
+        .reaction {
+            margin-top: 56px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+            font-family: var(--font-mono);
+        }
+
+        .reaction-chip {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            padding: 14px 18px;
+            font-size: 13.5px;
+            color: var(--charcoal);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .reaction-chip b {
+            display: block;
+            font-family: var(--font-body);
+            font-size: 14.5px;
+            font-weight: 700;
+            margin-top: 2px;
+        }
+
+        .reaction-op {
+            font-size: 20px;
+            color: var(--slate);
+        }
+
+        .reaction-arrow {
+            color: var(--ember);
+            font-size: 22px;
+        }
+
+        .reaction-result {
+            background: var(--ink);
+            color: var(--white);
+            border-radius: 10px;
+            padding: 14px 18px;
+            font-size: 13.5px;
+        }
+
+        .reaction-result b {
+            display: block;
+            font-family: var(--font-body);
+            font-size: 14.5px;
+            font-weight: 700;
+            color: var(--spark-2);
+            margin-top: 2px;
+        }
+
+        /* ============ FEATURES ============ */
+        .section {
+            padding: 64px 0;
+        }
+
+        .section-head {
+            max-width: 640px;
+            margin-bottom: 40px;
+        }
+
+        .section-tag {
+            font-family: var(--font-mono);
+            font-size: 12.5px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--slate);
+        }
+
+        .section-head h2 {
+            font-size: clamp(28px, 3.4vw, 38px);
+            margin-top: 10px;
+            color: var(--ink);
+            letter-spacing: -0.01em;
+        }
+
+        .section-head p {
+            color: var(--slate);
+            margin-top: 12px;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        @media (max-width: 860px) {
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .feature-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            padding: 28px;
+        }
+
+        .feature-num {
+            font-family: var(--font-mono);
+            font-size: 13px;
+            color: var(--ember);
+        }
+
+        .feature-card h3 {
+            font-size: 19px;
+            margin-top: 14px;
+            color: var(--ink);
+        }
+
+        .feature-card p {
+            margin-top: 10px;
+            color: var(--slate);
+            font-size: 14.5px;
+            line-height: 1.6;
+        }
+
+        /* ============ TEMPLATE SHOWCASE STRIP ============ */
+        .strip-wrap {
+            overflow: hidden;
+            padding: 8px 0;
+        }
+
+        .strip {
+            display: flex;
+            gap: 18px;
+            animation: scrollstrip 46s linear infinite;
+            width: max-content;
+        }
+
+        .strip-wrap:hover .strip {
+            animation-play-state: paused;
+        }
+
+        @keyframes scrollstrip {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+        .strip-card {
+            width: 150px;
+            flex: none;
+        }
+
+        /* ============ HOW IT WORKS ============ */
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            counter-reset: step;
+        }
+
+        @media (max-width: 860px) {
+            .steps {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .step-card {
+            position: relative;
+            padding-top: 6px;
+        }
+
+        .step-num {
+            font-family: var(--font-display);
+            font-size: 46px;
+            color: var(--paper-2);
+            -webkit-text-stroke: 1.5px var(--ink);
+            font-weight: 600;
+        }
+
+        .step-card h3 {
+            font-size: 19px;
+            color: var(--ink);
+            margin-top: 8px;
+        }
+
+        .step-card p {
+            color: var(--slate);
+            font-size: 14.5px;
+            margin-top: 8px;
+            line-height: 1.6;
+        }
+
+        /* ============ FOOTER ============ */
+        .site-footer {
+            border-top: 1px solid var(--line);
+            background: var(--ink);
+            color: #cfd3dc;
+            padding: 56px 0 28px;
+            margin-top: 40px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr 1fr 1fr;
+            gap: 32px;
+        }
+
+        @media (max-width: 760px) {
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .footer-grid h4 {
+            color: var(--white);
+            font-family: var(--font-body);
+            font-size: 14px;
+            margin-bottom: 14px;
+        }
+
+        .footer-grid ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+        }
+
+        .footer-grid a {
+            font-size: 14px;
+            color: #a9aebc;
+        }
+
+        .footer-grid a:hover {
+            color: var(--spark-2);
+        }
+
+        .footer-brand p {
+            color: #a9aebc;
+            font-size: 14px;
+            margin-top: 12px;
+            max-width: 280px;
+            line-height: 1.6;
+        }
+
+        .footer-bottom {
+            margin-top: 44px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 13px;
+            color: #8b90a0;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        /* ============ TEMPLATES PAGE ============ */
+        .templates-header {
+            padding: 56px 0 20px;
+        }
+
+        .filter-row {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 26px;
+        }
+
+        .filter-chip {
+            border: 1px solid var(--line);
+            background: var(--white);
+            padding: 8px 16px;
+            border-radius: 999px;
+            font-size: 13.5px;
+            font-weight: 500;
+            color: var(--slate);
+        }
+
+        .filter-chip.active {
+            background: var(--ink);
+            color: var(--white);
+            border-color: var(--ink);
+        }
+
+        .template-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+            gap: 22px;
+            padding: 20px 0 70px;
+        }
+
+        .tpl-card {
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            background: var(--white);
+            overflow: hidden;
+            transition: box-shadow .15s ease, transform .15s ease;
+        }
+
+        .tpl-card:hover {
+            box-shadow: var(--shadow);
+            transform: translateY(-3px);
+        }
+
+        .tpl-thumb {
+            height: 290px;
+            overflow: hidden;
+            position: relative;
+            background: var(--paper-2);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .tpl-thumb-inner {
+            transform: scale(0.27);
+            transform-origin: top left;
+            width: 370.3%;
+            pointer-events: none;
+        }
+
+        .tpl-badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: rgba(255, 255, 255, 0.92);
+            border: 1px solid var(--line);
+            font-family: var(--font-mono);
+            font-size: 10.5px;
+            padding: 4px 8px;
+            border-radius: 6px;
+            color: var(--ink);
+            z-index: 2;
+        }
+
+        .tpl-meta {
+            padding: 14px 16px 16px;
+        }
+
+        .tpl-meta h4 {
+            font-family: var(--font-body);
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--ink);
+        }
+
+        .tpl-meta span {
+            font-size: 12.5px;
+            color: var(--slate);
+            display: block;
+            margin-top: 2px;
+        }
+
+        .tpl-meta .btn {
+            margin-top: 12px;
+        }
+
+        /* ============ BUILDER PAGE ============ */
+        .builder-shell {
+            display: grid;
+            grid-template-columns: 420px 1fr;
+            gap: 0;
+            min-height: calc(100vh - 72px);
+        }
+
+        @media (max-width: 980px) {
+            .builder-shell {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .builder-form {
+            padding: 28px 26px 100px;
+            border-right: 1px solid var(--line);
+            max-height: calc(100vh - 72px);
+            overflow-y: auto;
+        }
+
+        .builder-preview-pane {
+            background: #EDEAE2;
+            padding: 28px;
+            max-height: calc(100vh - 72px);
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .builder-topbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 18px;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .builder-topbar .tpl-name {
+            font-family: var(--font-mono);
+            font-size: 12.5px;
+            color: var(--slate);
+        }
+
+        .builder-topbar .tpl-name b {
+            color: var(--ink);
+            font-family: var(--font-body);
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .empty-state {
+            max-width: 420px;
+            margin: 80px auto;
+            text-align: center;
+        }
+
+        .empty-state h3 {
+            font-size: 22px;
+            color: var(--ink);
+            margin-top: 16px;
+        }
+
+        .empty-state p {
+            color: var(--slate);
+            margin-top: 10px;
+            font-size: 14.5px;
+        }
+
+        .acc {
+            border: 1px solid var(--line);
+            border-radius: var(--radius-sm);
+            margin-bottom: 12px;
+            background: var(--white);
+            overflow: hidden;
+        }
+
+        .acc-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 16px;
+            font-weight: 600;
+            font-size: 14.5px;
+            color: var(--ink);
+            background: var(--white);
+            border: none;
+            width: 100%;
+            text-align: left;
+        }
+
+        .acc-head .chev {
+            transition: transform .15s ease;
+            color: var(--slate);
+        }
+
+        .acc.open .acc-head .chev {
+            transform: rotate(180deg);
+        }
+
+        .acc-body {
+            display: none;
+            padding: 4px 16px 18px;
+        }
+
+        .acc.open .acc-body {
+            display: block;
+        }
+
+        .field {
+            margin-bottom: 12px;
+        }
+
+        .field label {
+            display: block;
+            font-size: 12.5px;
+            font-weight: 600;
+            color: var(--slate);
+            margin-bottom: 5px;
+        }
+
+        .field input,
+        .field textarea,
+        .field select {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 14px;
+            background: var(--paper);
+            color: var(--charcoal);
+        }
+
+        .field input:focus,
+        .field textarea:focus,
+        .field select:focus {
+            outline: 2px solid var(--spark);
+            outline-offset: 1px;
+            border-color: var(--spark);
+        }
+
+        .field textarea {
+            resize: vertical;
+            min-height: 70px;
+        }
+
+        .field-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .repeat-item {
+            border: 1px dashed var(--line);
+            border-radius: 8px;
+            padding: 12px;
+            margin-bottom: 12px;
+            position: relative;
+            background: var(--paper-2);
+        }
+
+        .repeat-item .rm-btn {
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            background: none;
+            border: none;
+            color: var(--ember);
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .add-btn {
+            width: 100%;
+            border: 1px dashed var(--slate);
+            background: none;
+            border-radius: 8px;
+            padding: 10px;
+            font-size: 13.5px;
+            font-weight: 600;
+            color: var(--slate);
+        }
+
+        .add-btn:hover {
+            border-color: var(--ink);
+            color: var(--ink);
+        }
+
+        .checklist {
+            border: 1px solid var(--line);
+            border-radius: var(--radius-sm);
+            padding: 14px 16px;
+            background: #FFFDF7;
+            margin-bottom: 16px;
+        }
+
+        .checklist h5 {
+            font-size: 13px;
+            color: var(--ink);
+            margin-bottom: 8px;
+        }
+
+        .chk-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 12.5px;
+            color: var(--slate);
+            padding: 3px 0;
+        }
+
+        .chk-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--line);
+            flex: none;
+        }
+
+        .chk-item.done .chk-dot {
+            background: #3AA655;
+        }
+
+        .chk-item.done {
+            color: var(--charcoal);
+        }
+
+        .resume-paper {
+            width: 816px;
+            max-width: 100%;
+            min-height: 1056px;
+            background: #fff;
+            box-shadow: var(--shadow);
+            padding: 0;
+        }
+
+        @media (max-width: 860px) {
+            .resume-paper {
+                transform: scale(0.42);
+                transform-origin: top center;
+                margin-bottom: -580px;
+            }
+        }
+
+        @media (min-width: 861px) and (max-width: 1180px) {
+            .resume-paper {
+                transform: scale(0.72);
+                transform-origin: top center;
+                margin-bottom: -280px;
+            }
+        }
+
+        /* ============ BLOG ============ */
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            padding: 20px 0 70px;
+        }
+
+        @media (max-width: 860px) {
+            .blog-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .blog-card {
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            background: var(--white);
+            overflow: hidden;
+        }
+
+        .blog-cover {
+            height: 150px;
+            background: linear-gradient(135deg, var(--ink), var(--ink-2));
+            position: relative;
+        }
+
+        .blog-cover span {
+            position: absolute;
+            bottom: 12px;
+            left: 16px;
+            font-family: var(--font-mono);
+            font-size: 11.5px;
+            color: var(--spark-2);
+        }
+
+        .blog-body {
+            padding: 20px;
+        }
+
+        .blog-body h3 {
+            font-size: 18px;
+            color: var(--ink);
+        }
+
+        .blog-body p {
+            color: var(--slate);
+            font-size: 14px;
+            margin-top: 8px;
+            line-height: 1.6;
+        }
+
+        .blog-body .read-more {
+            margin-top: 14px;
+            font-size: 13.5px;
+            font-weight: 700;
+            color: var(--ember);
+            display: inline-block;
+        }
+
+        .article-wrap {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 50px 28px 90px;
+        }
+
+        .article-wrap .eyebrow {
+            margin-bottom: 16px;
+        }
+
+        .article-wrap h1 {
+            font-size: 36px;
+            color: var(--ink);
+        }
+
+        .article-meta {
+            color: var(--slate);
+            font-size: 13.5px;
+            margin-top: 14px;
+            font-family: var(--font-mono);
+        }
+
+        .article-body {
+            margin-top: 30px;
+            font-size: 17px;
+            line-height: 1.8;
+            color: #33394a;
+        }
+
+        .article-body h3 {
+            font-size: 21px;
+            color: var(--ink);
+            margin-top: 32px;
+            margin-bottom: 10px;
+            font-family: var(--font-body);
+            font-weight: 700;
+        }
+
+        .article-body p {
+            margin-bottom: 16px;
+        }
+
+        .article-body ul {
+            margin-bottom: 16px;
+            padding-left: 20px;
+        }
+
+        .article-body li {
+            margin-bottom: 8px;
+        }
+
+        /* ============ CONTACT ============ */
+        .contact-wrap {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 50px 28px 90px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        @media (max-width: 800px) {
+            .contact-wrap {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .contact-info-item {
+            display: flex;
+            gap: 14px;
+            padding: 16px 0;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .contact-info-item .ic {
+            width: 38px;
+            height: 38px;
+            border-radius: 8px;
+            background: var(--paper-2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            flex: none;
+        }
+
+        .contact-info-item h4 {
+            font-size: 14.5px;
+            color: var(--ink);
+            margin-bottom: 3px;
+        }
+
+        .contact-info-item p {
+            font-size: 13.5px;
+            color: var(--slate);
+        }
+
+        .contact-form .field {
+            margin-bottom: 16px;
+        }
+
+        .success-msg {
+            background: #eaf7ee;
+            border: 1px solid #bfe6c9;
+            color: #1e6b34;
+            padding: 14px 16px;
+            border-radius: 8px;
+            font-size: 14px;
+            margin-top: 14px;
+            display: none;
+        }
+
+        .success-msg.show {
+            display: block;
+        }
+
+        /* ============ LEGAL PAGES ============ */
+        .legal-wrap {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 50px 28px 90px;
+        }
+
+        .legal-wrap h1 {
+            font-size: 34px;
+            color: var(--ink);
+        }
+
+        .legal-wrap .updated {
+            color: var(--slate);
+            font-size: 13.5px;
+            margin-top: 10px;
+            font-family: var(--font-mono);
+        }
+
+        .legal-wrap h3 {
+            font-size: 19px;
+            color: var(--ink);
+            margin-top: 30px;
+            margin-bottom: 8px;
+        }
+
+        .legal-wrap p,
+        .legal-wrap li {
+            font-size: 15px;
+            line-height: 1.75;
+            color: #3a4051;
+            margin-bottom: 12px;
+        }
+
+        .legal-wrap ul {
+            padding-left: 20px;
+        }
+
+        /* ============ RESUME TEMPLATE STYLES (shared) ============ */
+        .rt {
+            width: 100%;
+            min-height: 1056px;
+            font-family: var(--tf-body);
+            color: var(--tc-text);
+            background: #fff;
+            position: relative;
+        }
+
+        .rt-name {
+            font-family: var(--tf-head);
+            font-weight: 700;
+            color: var(--tc-primary);
+            letter-spacing: -0.01em;
+        }
+
+        .rt-title {
+            color: var(--tc-accent);
+            font-weight: 600;
+        }
+
+        .rt-contact {
+            color: var(--tc-sub);
+        }
+
+        .rt-section-title {
+            font-family: var(--tf-head);
+            font-weight: 700;
+            color: var(--tc-primary);
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+
+        .rt-divider {
+            height: 2px;
+            background: var(--tc-accent);
+        }
+
+        .rt-bullets {
+            margin: 0;
+            padding-left: 18px;
+        }
+
+        .rt-bullets li {
+            margin-bottom: 4px;
+        }
+
+        .rt-entry {
+            margin-bottom: 14px;
+        }
+
+        .rt-entry-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .rt-role {
+            font-weight: 700;
+            color: var(--tc-text);
+        }
+
+        .rt-org {
+            color: var(--tc-accent);
+            font-weight: 600;
+        }
+
+        .rt-dates {
+            font-family: var(--tf-mono);
+            color: var(--tc-sub);
+            white-space: nowrap;
+        }
+
+        .rt-skill-pill {
+            display: inline-block;
+            background: var(--tc-pill-bg);
+            color: var(--tc-pill-text);
+            padding: 4px 10px;
+            border-radius: 5px;
+            font-size: 0.85em;
+            margin: 0 6px 6px 0;
+        }
+
+        @media print {
+
+            .site-nav,
+            .site-footer,
+            .builder-form,
+            .builder-topbar,
+            .empty-state,
+            .no-print {
+                display: none !important;
+            }
+
+            body {
+                background: #fff;
+            }
+
+            .resume-paper {
+                box-shadow: none !important;
+                transform: none !important;
+                margin: 0 !important;
+            }
+
+            .builder-preview-pane {
+                background: #fff !important;
+                padding: 0 !important;
+            }
+
+            .builder-shell {
+                grid-template-columns: 1fr !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="container">
+            <div class="brand" onclick="showPage('home')" aria-label="Catalyst Resume Home">
+                <span class="brand-mark" aria-hidden="true"></span>Catalyst Resume
+            </div>
+            <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+            <div class="nav-links" role="navigation">
+                <button onclick="showPage('home')" data-nav="home" aria-current="page">Home</button>
+                <button onclick="showPage('templates')" data-nav="templates">Templates</button>
+                <button onclick="showPage('builder')" data-nav="builder">Build Resume</button>
+                <button onclick="showPage('blog')" data-nav="blog">Blog</button>
+                <button onclick="showPage('contact')" data-nav="contact">Contact</button>
+                <button class="nav-cta" onclick="showPage('templates')">Get Started</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================= HOME ================= -->
+    <section id="page-home" class="page active" aria-labelledby="home-heading">
+        <div class="hero">
+            <div class="container">
+                <span class="eyebrow"><span class="dot" aria-hidden="true"></span>30+ ATS-TESTED TEMPLATES · FREE PDF DOWNLOAD</span>
+                <h1 id="home-heading">Turn your career into <em>a catalyst</em> for your next interview.</h1>
+                <p class="hero-sub">Pick a professionally designed template, fill in your story, and export a polished,
+                    recruiter-ready resume in minutes — built to pass applicant tracking systems and land on the "yes"
+                    pile.</p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary" onclick="showPage('templates')">Browse templates →</button>
+                    <button class="btn btn-outline" onclick="showPage('builder')">Continue building</button>
+                </div>
+                <div class="reaction">
+                    <div class="reaction-chip">Your experience<b>Scattered &amp; unclear</b></div>
+                    <div class="reaction-op" aria-hidden="true">+</div>
+                    <div class="reaction-chip">Catalyst Resume<b>Structure &amp; design</b></div>
+                    <div class="reaction-arrow" aria-hidden="true">⟶</div>
+                    <div class="reaction-result">Recruiter reaction<b>"Let's talk."</b></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-tag">Why it works</span>
+                    <h2>Built for the six seconds a recruiter actually spends reading.</h2>
+                    <p>Studies on recruiter behavior consistently show resumes get a first glance of just a few seconds.
+                        Every template here is structured so the important facts — your title, impact, and trajectory —
+                        are impossible to miss.</p>
+                </div>
+                <div class="feature-grid">
+                    <article class="feature-card">
+                        <div class="feature-num">01</div>
+                        <h3>ATS-friendly by design</h3>
+                        <p>Clean semantic structure, standard section headers, and no hidden text-boxes or tables that
+                            confuse applicant tracking software.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-num">02</div>
+                        <h3>30+ professional templates</h3>
+                        <p>Six distinct layouts, each in five refined color stories — from boardroom-classic to
+                            modern-creative — so your resume fits your industry.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-num">03</div>
+                        <h3>Live preview, instant PDF</h3>
+                        <p>Fill one form and watch your resume build itself in real time. Download a print-ready PDF the
+                            moment it looks right.</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+
+        <div class="section" style="padding-top:0;">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-tag">The library</span>
+                    <h2>A template for every industry and stage of career.</h2>
+                </div>
+            </div>
+            <div class="strip-wrap">
+                <div class="strip" id="home-strip" aria-label="Template showcase carousel"></div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-tag">How it works</span>
+                    <h2>Three steps. No guesswork.</h2>
+                </div>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-num">01</div>
+                        <h3>Select a template</h3>
+                        <p>Browse the library and choose the layout and color story that fits your industry and
+                            personality.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-num">02</div>
+                        <h3>Fill in your details</h3>
+                        <p>Add your experience, education, and skills in a guided form. Your resume updates live as you
+                            type.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-num">03</div>
+                        <h3>Download &amp; apply</h3>
+                        <p>Export a polished, print-ready PDF and start sending it to the jobs you actually want.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= TEMPLATES ================= -->
+    <section id="page-templates" class="page" aria-labelledby="templates-heading">
+        <div class="container templates-header">
+            <span class="section-tag">The library</span>
+            <h2 id="templates-heading" style="font-size:clamp(28px,3.6vw,40px);color:var(--ink);margin-top:10px;">30 templates. Pick your
+                starting point.</h2>
+            <p style="color:var(--slate);margin-top:10px;max-width:600px;">Every template is built on the same clean
+                structure recruiters and ATS software expect — only the layout and color story change.</p>
+            <div class="filter-row" id="filter-row" role="tablist" aria-label="Filter templates by category"></div>
+        </div>
+        <div class="container">
+            <div class="template-grid" id="template-grid"></div>
+        </div>
+    </section>
+
+    <!-- ================= BUILDER ================= -->
+    <section id="page-builder" class="page" aria-labelledby="builder-heading">
+        <div class="builder-shell">
+            <div class="builder-form" id="builder-form-empty" style="display:none;">
+                <div class="empty-state" style="margin-top:40px;">
+                    <div style="font-size:38px;" aria-hidden="true">🧪</div>
+                    <h3 id="builder-heading">No template selected yet</h3>
+                    <p>Choose one of our 30 templates first — your resume will be built on top of it.</p>
+                    <button class="btn btn-primary" style="margin-top:18px;" onclick="showPage('templates')">Browse
+                        templates</button>
+                </div>
+            </div>
+            <div class="builder-form" id="builder-form" style="display:none;" aria-label="Resume builder form"></div>
+            <div class="builder-preview-pane" id="builder-preview-pane" style="display:none;" aria-label="Resume preview">
+                <div class="builder-topbar" style="width:816px;max-width:100%;">
+                    <div class="tpl-name">Template<br><b id="active-tpl-name">—</b></div>
+                    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                        <button class="btn btn-outline btn-sm" onclick="showPage('templates')">Change template</button>
+                        <button class="btn btn-primary btn-sm" onclick="downloadResumePdf(event)">⬇ Download
+                            PDF</button>
+                    </div>
+                </div>
+                <div class="resume-paper" id="resume-paper"></div>
+            </div>
+            <div class="builder-preview-pane" id="builder-preview-empty">
+                <div class="empty-state">
+                    <p style="color:var(--slate);">Your live resume preview will appear here.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= BLOG LIST ================= -->
+    <section id="page-blog" class="page" aria-labelledby="blog-heading">
+        <div class="container templates-header">
+            <span class="section-tag">Resources</span>
+            <h2 id="blog-heading" style="font-size:clamp(28px,3.6vw,40px);color:var(--ink);margin-top:10px;">The Catalyst Journal</h2>
+            <p style="color:var(--slate);margin-top:10px;max-width:600px;">Practical, no-fluff advice on resumes, ATS
+                systems, and job search strategy.</p>
+        </div>
+        <div class="container">
+            <div class="blog-grid" id="blog-grid"></div>
+        </div>
+    </section>
+
+    <!-- ================= BLOG ARTICLE ================= -->
+    <section id="page-article" class="page" aria-labelledby="article-heading">
+        <div class="article-wrap" id="article-content"></div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="page-contact" class="page" aria-labelledby="contact-heading">
+        <div class="container">
+            <div style="padding:50px 0 0;">
+                <span class="section-tag">Get in touch</span>
+                <h2 id="contact-heading" style="font-size:clamp(28px,3.6vw,40px);color:var(--ink);margin-top:10px;">We'd love to hear from
+                    you.</h2>
+            </div>
+        </div>
+        <div class="contact-wrap">
+            <div>
+                <div class="contact-info-item">
+                    <div class="ic" aria-hidden="true">✉️</div>
+                    <div>
+                        <h4>Email</h4>
+                        <p>hamailsyed139@gmail.com</p>
+                    </div>
+                </div>
+                <div class="contact-info-item">
+                    <div class="ic" aria-hidden="true">💬</div>
+                    <div>
+                        <h4>Support</h4>
+                        <p>24/7 Available</p>
+                    </div>
+                </div>
+                <div class="contact-info-item">
+                    <div class="ic" aria-hidden="true">📍</div>
+                    <div>
+                        <h4>Based</h4>
+                        <p>Remote-first, serving job seekers worldwide</p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form onsubmit="return submitContact(event)" aria-label="Contact form">
+                    <div class="field"><label for="contact-name">Your Name</label><input type="text" name="name" id="contact-name" required></div>
+                    <div class="field"><label for="contact-email">Your Email</label><input type="email" name="email" id="contact-email" required></div>
+                    <div class="field"><label for="contact-message">Message</label><textarea rows="5" name="message" id="contact-message" required></textarea>
+                    </div>
+                    <button class="btn btn-primary btn-block" type="submit" id="contactSubmitBtn">Send message</button>
+                    <div class="success-msg" id="contact-success">Thanks — your message has been sent. We'll get back to
+                        you soon.</div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PRIVACY ================= -->
+    <section id="page-privacy" class="page" aria-labelledby="privacy-heading">
+        <div class="legal-wrap">
+            <h1 id="privacy-heading">Privacy Policy</h1>
+            <p class="updated">Last updated: July 2026</p>
+            <p>Catalyst Resume ("we", "us") builds this policy around one idea: your resume is personal, and the details
+                you type into this builder belong to you, not to us.</p>
+            <h3>1. What we collect</h3>
+            <p>When you use the resume builder, the information you enter — your name, contact details, work history,
+                education, and skills — stays in your browser session so it can be rendered into your document. If you
+                contact us through the form on this site, we receive the name, email, and message you provide.</p>
+            <h3>2. How we use it</h3>
+            <ul>
+                <li>To generate the resume preview and PDF you request.</li>
+                <li>To respond to support or contact requests you send us.</li>
+                <li>To understand, in aggregate, which templates and features are most useful, so we can improve them.
+                </li>
+            </ul>
+            <h3>3. What we don't do</h3>
+            <p>We don't sell your personal information. We don't share the contents of your resume with employers, data
+                brokers, or advertisers.</p>
+            <h3>4. Cookies and analytics</h3>
+            <p>We may use minimal, privacy-respecting analytics to understand overall traffic patterns. These do not
+                identify you personally.</p>
+            <h3>5. Your choices</h3>
+            <p>You can clear your resume data at any time by refreshing the builder or clearing your browser session.
+                Because we don't require an account to build a resume, there is no server-side profile to delete.</p>
+            <h3>6. Changes to this policy</h3>
+            <p>If this policy changes, we'll update the date above. Continued use of Catalyst Resume after a change
+                means you accept the updated terms.</p>
+            <h3>7. Contact us</h3>
+            <p>Questions about this policy can be sent through our Contact page or to hello@catalystresume.com.</p>
+        </div>
+    </section>
+
+    <!-- ================= TERMS ================= -->
+    <section id="page-terms" class="page" aria-labelledby="terms-heading">
+        <div class="legal-wrap">
+            <h1 id="terms-heading">Terms &amp; Conditions</h1>
+            <p class="updated">Last updated: July 2026</p>
+            <p>These terms govern your use of Catalyst Resume. By using this site, you agree to them.</p>
+            <h3>1. The service</h3>
+            <p>Catalyst Resume provides templates and a builder tool to help you create a resume document. The finished
+                document is yours to use, edit, print, and submit to employers as you see fit.</p>
+            <h3>2. Accuracy of content</h3>
+            <p>You are responsible for the accuracy of the information you enter into your resume. We do not verify
+                employment history, education, or any other claim you make in a document you create here.</p>
+            <h3>3. No guarantee of outcomes</h3>
+            <p>While every template is designed with ATS-compatibility and readability in mind, we cannot guarantee that
+                any specific employer, applicant tracking system, or recruiter will respond in a particular way to your
+                resume.</p>
+            <h3>4. Acceptable use</h3>
+            <ul>
+                <li>Don't use the builder to create fraudulent or impersonating documents.</li>
+                <li>Don't attempt to disrupt, reverse-engineer, or overload the service.</li>
+                <li>Don't misrepresent a template's output as endorsed by a third party.</li>
+            </ul>
+            <h3>5. Intellectual property</h3>
+            <p>The template designs, code, and branding of Catalyst Resume belong to us. The content you type into your
+                resume — your personal and professional information — belongs to you.</p>
+            <h3>6. Limitation of liability</h3>
+            <p>Catalyst Resume is provided "as is." We are not liable for hiring decisions, lost opportunities, or
+                damages arising from the use of documents created with this tool.</p>
+            <h3>7. Changes to these terms</h3>
+            <p>We may update these terms occasionally. Continued use after an update means you accept the revised terms.
+            </p>
+            <h3>8. Contact</h3>
+            <p>Questions about these terms can be sent through our Contact page.</p>
+        </div>
+    </section>
+
+    <footer class="site-footer no-print">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="brand" style="color:var(--white);">
+                        <span class="brand-mark" aria-hidden="true"></span>Catalyst Resume
+                    </div>
+                    <p>A resume builder with 30 professional, ATS-friendly templates — pick one, fill it in, download
+                        your PDF.</p>
+                </div>
+                <div>
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a onclick="showPage('templates')">Templates</a></li>
+                        <li><a onclick="showPage('builder')">Build resume</a></li>
+                        <li><a onclick="showPage('blog')">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a onclick="showPage('contact')">Contact</a></li>
+                        <li><a onclick="showPage('privacy')">Privacy policy</a></li>
+                        <li><a onclick="showPage('terms')">Terms &amp; conditions</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Get started</h4>
+                    <ul>
+                        <li><a onclick="showPage('templates')">Browse 30 templates →</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Catalyst Resume. All rights reserved.</span>
+                <span>Made for people who'd rather be working than formatting.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        /* =========================================================
+           CATALYST RESUME — app.js
+           Template engine + builder logic + page routing
+           ========================================================= */
+
+        /* ---------- THEME PALETTES (5) ---------- */
+        const THEMES = [
+            {
+                id: 'onyx', name: 'Onyx', primary: '#10192E', accent: '#C7861B', sub: '#5B6472', text: '#1D2430',
+                pillBg: '#10192E', pillText: '#F0C878'
+            },
+            {
+                id: 'verdant', name: 'Verdant', primary: '#123524', accent: '#A9812F', sub: '#5B6A5F', text: '#1C2620',
+                pillBg: '#123524', pillText: '#D9C48B'
+            },
+            {
+                id: 'graphite', name: 'Graphite', primary: '#24272B', accent: '#D6553E', sub: '#6B6F75', text: '#202327',
+                pillBg: '#24272B', pillText: '#F2AE9C'
+            },
+            {
+                id: 'bordeaux', name: 'Bordeaux', primary: '#5A1F2A', accent: '#B4553F', sub: '#7A6467', text: '#2B1C1F',
+                pillBg: '#5A1F2A', pillText: '#E9C9B7'
+            },
+            {
+                id: 'lagoon', name: 'Lagoon', primary: '#0F3D3E', accent: '#2E8F8A', sub: '#57706F', text: '#182727',
+                pillBg: '#0F3D3E', pillText: '#BFE9E6'
+            },
+        ];
+
+        /* ---------- LAYOUTS (6) ---------- */
+        const LAYOUTS = [
+            {
+                id: 'classic', name: 'Meridian', ats: 'ATS Optimized', tagline: 'Traditional single column, built to sail through any ATS.',
+                fonts: {
+                    head: "'Source Serif Pro', Georgia, serif", body: "'Inter', sans-serif",
+                    mono: "'IBM Plex Mono', monospace"
+                }
+            },
+            {
+                id: 'sidebar', name: 'Ascent', ats: 'Visual Impact', tagline: 'A confident sidebar profile with a strong visual identity.',
+                fonts: {
+                    head: "'Playfair Display', Georgia, serif", body: "'Inter', sans-serif",
+                    mono: "'IBM Plex Mono', monospace"
+                }
+            },
+            {
+                id: 'twocolumn', name: 'Beacon', ats: 'Visual Impact', tagline: 'A bold header banner over an organized two-column body.',
+                fonts: {
+                    head: "'Fraunces', Georgia, serif", body: "'Inter', sans-serif",
+                    mono: "'IBM Plex Mono', monospace"
+                }
+            },
+            {
+                id: 'timeline', name: 'Pathway', ats: 'ATS Friendly', tagline: 'Your career told as a clear timeline of milestones.',
+                fonts: {
+                    head: "'Lora', Georgia, serif", body: "'Inter', sans-serif",
+                    mono: "'JetBrains Mono', monospace"
+                }
+            },
+            {
+                id: 'compact', name: 'Ledger', ats: 'ATS Optimized', tagline: 'Dense and efficient — built for deep, long experience.',
+                fonts: {
+                    head: "'Inter', sans-serif", body: "'Inter', sans-serif",
+                    mono: "'IBM Plex Mono', monospace"
+                }
+            },
+            {
+                id: 'elegant', name: 'Crest', ats: 'ATS Friendly', tagline: 'Quiet and refined, with a single signature accent bar.',
+                fonts: {
+                    head: "'Merriweather', Georgia, serif", body: "'Inter', sans-serif",
+                    mono: "'IBM Plex Mono', monospace"
+                }
+            },
+        ];
+
+        /* ---------- GENERATE 30 TEMPLATES (6 layouts x 5 themes) ---------- */
+        const TEMPLATES = [];
+        LAYOUTS.forEach(layout => {
+            THEMES.forEach(theme => {
+                TEMPLATES.push({
+                    id: layout.id + '-' + theme.id,
+                    name: layout.name + ' — ' + theme.name,
+                    layout,
+                    theme
+                });
+            });
+        });
+
+        /* ---------- SAMPLE DATA (for thumbnails) ---------- */
+        const SAMPLE_DATA = {
+            personal: {
+                fullName: 'Aiden Cole', jobTitle: 'Senior Product Manager', email: 'aiden.cole@email.com',
+                phone: '(555) 214-9082', location: 'Austin, TX', linkedin: 'linkedin.com/in/aidencole',
+                website: 'aidencole.com'
+            },
+            summary: 'Product manager with 8+ years leading cross-functional teams to ship B2B SaaS features used by 2M+ monthly users. Known for turning ambiguous problems into shipped, measurable outcomes.',
+            experience: [
+                {
+                    role: 'Senior Product Manager', company: 'Northwind Analytics', location: 'Austin, TX',
+                    startDate: '2022', endDate: 'Present', current: true,
+                    bullets: ['Led redesign of onboarding flow, lifting activation rate from 41% to 63% in two quarters',
+                        'Shipped usage-based billing across 3 product lines, adding $2.4M in annual recurring revenue',
+                        'Managed a team of 4 designers and 9 engineers across 2 time zones'
+                    ]
+                },
+                {
+                    role: 'Product Manager', company: 'Fieldstone Software', location: 'Remote', startDate: '2019',
+                    endDate: '2022', current: false,
+                    bullets: ['Owned the reporting dashboard from concept to launch, reaching 78% weekly active usage',
+                        'Ran quarterly discovery interviews with 40+ customers to prioritize the roadmap'
+                    ]
+                }
+            ],
+            education: [{
+                degree: 'B.S. in Business Administration', school: 'University of Texas at Austin',
+                location: 'Austin, TX', startDate: '2011', endDate: '2015', details: ''
+            }],
+            skills: ['Product Strategy', 'Roadmapping', 'SQL', 'A/B Testing', 'Figma', 'Stakeholder Management',
+                'Agile/Scrum', 'User Research'
+            ],
+            projects: [{
+                name: 'Internal Analytics Toolkit',
+                description: 'Built a self-serve reporting tool adopted by 6 internal teams, cutting ad-hoc data requests by 70%.',
+                link: ''
+            }],
+            certifications: [{ name: 'Certified Scrum Product Owner', issuer: 'Scrum Alliance', date: '2021' }],
+            languages: [{ name: 'English', level: 'Native' }, { name: 'Spanish', level: 'Conversational' }]
+        };
+
+        /* ---------- LIVE RESUME DATA (starts empty) ---------- */
+        let resumeData = {
+            personal: { fullName: '', jobTitle: '', email: '', phone: '', location: '', linkedin: '', website: '' },
+            summary: '',
+            experience: [{
+                role: '', company: '', location: '', startDate: '', endDate: '', current: false,
+                bullets: ['']
+            }],
+            education: [{ degree: '', school: '', location: '', startDate: '', endDate: '', details: '' }],
+            skills: [],
+            projects: [],
+            certifications: [],
+            languages: []
+        };
+        let selectedTemplateId = null;
+
+        /* =========================================================
+           RESUME RENDER ENGINE
+           ========================================================= */
+        function esc(s) {
+            return (s == null ? '' : String(s)).replace(/[&<>]/g, c => ({
+                '&': '&amp;', '<': '&lt;',
+                '>': '&gt;'
+            }[c]));
+        }
+
+        function themeVars(tpl) {
+            const t = tpl.theme,
+                f = tpl.layout.fonts;
+            return `--tc-primary:${t.primary};--tc-accent:${t.accent};--tc-sub:${t.sub};--tc-text:${t.text};` +
+                `--tc-pill-bg:${t.pillBg};--tc-pill-text:${t.pillText};` +
+                `--tf-head:${f.head};--tf-body:${f.body};--tf-mono:${f.mono};`;
+        }
+
+        function contactParts(p) {
+            return [p.location, p.phone, p.email, p.linkedin, p.website].filter(v => v && v.trim());
+        }
+
+        function skillPills(skills) {
+            return skills.filter(s => s.trim()).map(s => `<span class="rt-skill-pill">${esc(s)}</span>`).join('');
+        }
+
+        function skillPlain(skills) {
+            return skills.filter(s => s.trim()).map(esc).join(' · ');
+        }
+
+        function expEntry(e, dense) {
+            const bullets = (e.bullets || []).filter(b => b && b.trim());
+            return `<div class="rt-entry">
+                <div class="rt-entry-head">
+                    <div><span class="rt-role">${esc(e.role) || 'Role title'}</span>${e.company ? ` <span class="rt-org">— ${esc(e.company)}</span>` : ''}${e.location ? ` <span style="color:var(--tc-sub);font-size:0.85em;"> · ${esc(e.location)}</span>` : ''}</div>
+                    <div class="rt-dates">${esc(e.startDate)}${e.startDate || e.endDate ? ' – ' : ''}${e.current ? 'Present' : esc(e.endDate)}</div>
+                </div>
+                ${bullets.length ? `<ul class="rt-bullets" style="${dense ? 'font-size:0.94em;margin-top:2px;' : 'margin-top:4px;'}">${bullets.map(b => `<li>${esc(b)}</li>`).join('')}</ul>` : ''}
+            </div>`;
+        }
+
+        function eduEntry(ed) {
+            return `<div class="rt-entry" style="margin-bottom:10px;">
+                <div class="rt-entry-head">
+                    <div><span class="rt-role">${esc(ed.degree) || 'Degree'}</span>${ed.school ? ` <span class="rt-org">— ${esc(ed.school)}</span>` : ''}</div>
+                    <div class="rt-dates">${esc(ed.startDate)}${ed.startDate || ed.endDate ? ' – ' : ''}${esc(ed.endDate)}</div>
+                </div>
+                ${ed.details ? `<p style="margin-top:3px;font-size:0.92em;color:var(--tc-sub);">${esc(ed.details)}</p>` : ''}
+            </div>`;
+        }
+
+        function projEntry(pr) {
+            return `<div class="rt-entry" style="margin-bottom:10px;">
+                <div class="rt-role">${esc(pr.name) || 'Project'}${pr.link ? ` <span style="font-family:var(--tf-mono);font-size:0.78em;color:var(--tc-accent);">(${esc(pr.link)})</span>` : ''}</div>
+                ${pr.description ? `<p style="margin-top:3px;font-size:0.92em;">${esc(pr.description)}</p>` : ''}
+            </div>`;
+        }
+
+        function certList(certs) {
+            return certs.filter(c => c.name).map(c =>
+                `<div style="margin-bottom:6px;font-size:0.92em;"><b>${esc(c.name)}</b>${c.issuer ? ` — ${esc(c.issuer)}` : ''}${c.date ? ` <span style="color:var(--tc-sub);font-family:var(--tf-mono);font-size:0.85em;">(${esc(c.date)})</span>` : ''}</div>`
+            ).join('');
+        }
+
+        function langList(langs) {
+            return langs.filter(l => l.name).map(l =>
+                `<div style="display:flex;justify-content:space-between;font-size:0.92em;margin-bottom:4px;"><span>${esc(l.name)}</span><span style="color:var(--tc-sub);">${esc(l.level)}</span></div>`
+            ).join('');
+        }
+
+        function sectionTitle(text, style) {
+            return `<div class="rt-section-title" style="font-size:12.5px;margin-bottom:8px;${style || ''}">${text}</div>`;
+        }
+
+        function hasContent(arr, key) { return arr && arr.some(x => key ? x[key] && x[key].trim() : true); }
+
+        /* ---- Layout renderers ---- */
+        function renderClassic(d, hasProj, hasCert, hasLang) {
+            return `<div style="padding:52px 58px;">
+                    <div style="text-align:center;border-bottom:2px solid var(--tc-accent);padding-bottom:16px;margin-bottom:22px;">
+                        <div class="rt-name" style="font-size:29px;">${esc(d.personal.fullName) || 'Your Name'}</div>
+                        <div class="rt-title" style="font-size:14.5px;margin-top:5px;">${esc(d.personal.jobTitle) || 'Your Job Title'}</div>
+                        <div class="rt-contact" style="font-size:12px;margin-top:9px;">${esc(contactParts(d.personal).join('   ·   '))}</div>
+                    </div>
+                    ${d.summary ? `<div style="margin-bottom:20px;">${sectionTitle('Summary')}<p style="font-size:13.5px;line-height:1.6;">${esc(d.summary)}</p></div>` : ''}
+                    ${hasContent(d.experience, 'role') ? `<div style="margin-bottom:20px;">${sectionTitle('Experience')}${d.experience.map(e => expEntry(e)).join('')}</div>` : ''}
+                    ${hasContent(d.education, 'degree') ? `<div style="margin-bottom:20px;">${sectionTitle('Education')}${d.education.map(eduEntry).join('')}</div>` : ''}
+                    ${d.skills.length ? `<div style="margin-bottom:20px;">${sectionTitle('Skills')}<p style="font-size:13.5px;">${skillPlain(d.skills)}</p></div>` : ''}
+                    ${hasProj ? `<div style="margin-bottom:20px;">${sectionTitle('Projects')}${d.projects.map(projEntry).join('')}</div>` : ''}
+                    <div style="display:flex;gap:40px;">
+                        ${hasCert ? `<div style="flex:1;">${sectionTitle('Certifications')}${certList(d.certifications)}</div>` : ''}
+                        ${hasLang ? `<div style="flex:1;">${sectionTitle('Languages')}${langList(d.languages)}</div>` : ''}
+                    </div>
+                </div>`;
+        }
+
+        function renderSidebar(d, hasProj, hasCert, hasLang) {
+            const initials = (d.personal.fullName || 'Y N').split(' ').filter(Boolean).map(w => w[0]).slice(0, 2).join('')
+                .toUpperCase();
+            return `<div style="display:flex;min-height:1056px;">
+                    <div style="width:33%;background:var(--tc-primary);color:#fff;padding:42px 26px;">
+                        <div style="width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,0.15);display:flex;align-items:center;justify-content:center;font-family:var(--tf-head);font-size:22px;font-weight:700;margin-bottom:18px;">${initials || 'YN'}</div>
+                        <div class="rt-name" style="color:#fff;font-size:22px;">${esc(d.personal.fullName) || 'Your Name'}</div>
+                        <div style="color:#e8c98a;font-weight:600;font-size:13px;margin-top:4px;">${esc(d.personal.jobTitle) || 'Your Job Title'}</div>
+                        <div style="height:1px;background:rgba(255,255,255,0.2);margin:18px 0;"></div>
+                        <div style="font-size:12px;line-height:2;opacity:0.9;">${contactParts(d.personal).map(esc).join('<br>')}</div>
+                        ${d.skills.length ? `<div style="margin-top:22px;"><div style="text-transform:uppercase;letter-spacing:0.06em;font-size:11px;opacity:0.75;margin-bottom:8px;">Skills</div>${d.skills.filter(s => s.trim()).map(s => `<div style="font-size:12px;padding:5px 0;border-bottom:1px solid rgba(255,255,255,0.12);">${esc(s)}</div>`).join('')}</div>` : ''}
+                        ${hasLang ? `<div style="margin-top:22px;"><div style="text-transform:uppercase;letter-spacing:0.06em;font-size:11px;opacity:0.75;margin-bottom:8px;">Languages</div>${d.languages.filter(l => l.name).map(l => `<div style="font-size:12px;padding:3px 0;">${esc(l.name)} <span style="opacity:0.7;">— ${esc(l.level)}</span></div>`).join('')}</div>` : ''}
+                    </div>
+                    <div style="width:67%;padding:42px 34px;">
+                        ${d.summary ? `<div style="margin-bottom:20px;">${sectionTitle('Profile')}<p style="font-size:13.5px;line-height:1.6;">${esc(d.summary)}</p></div>` : ''}
+                        ${hasContent(d.experience, 'role') ? `<div style="margin-bottom:20px;">${sectionTitle('Experience')}${d.experience.map(e => expEntry(e)).join('')}</div>` : ''}
+                        ${hasContent(d.education, 'degree') ? `<div style="margin-bottom:20px;">${sectionTitle('Education')}${d.education.map(eduEntry).join('')}</div>` : ''}
+                        ${hasProj ? `<div style="margin-bottom:20px;">${sectionTitle('Projects')}${d.projects.map(projEntry).join('')}</div>` : ''}
+                        ${hasCert ? `<div>${sectionTitle('Certifications')}${certList(d.certifications)}</div>` : ''}
+                    </div>
+                </div>`;
+        }
+
+        function renderTwocolumn(d, hasProj, hasCert, hasLang) {
+            return `<div>
+                    <div style="background:var(--tc-primary);color:#fff;padding:36px 46px;">
+                        <div class="rt-name" style="color:#fff;font-size:30px;">${esc(d.personal.fullName) || 'Your Name'}</div>
+                        <div style="color:var(--tc-accent);font-weight:600;font-size:14.5px;margin-top:4px;">${esc(d.personal.jobTitle) || 'Your Job Title'}</div>
+                        <div style="font-size:12px;margin-top:12px;opacity:0.85;">${esc(contactParts(d.personal).join('   ·   '))}</div>
+                    </div>
+                    <div style="display:flex;padding:32px 46px;gap:36px;">
+                        <div style="flex:1.65;">
+                            ${d.summary ? `<div style="margin-bottom:20px;">${sectionTitle('Summary')}<p style="font-size:13.5px;line-height:1.6;">${esc(d.summary)}</p></div>` : ''}
+                            ${hasContent(d.experience, 'role') ? `<div style="margin-bottom:20px;">${sectionTitle('Experience')}${d.experience.map(e => expEntry(e)).join('')}</div>` : ''}
+                            ${hasProj ? `<div>${sectionTitle('Projects')}${d.projects.map(projEntry).join('')}</div>` : ''}
+                        </div>
+                        <div style="flex:1;border-left:1px solid #eee;padding-left:26px;">
+                            ${d.skills.length ? `<div style="margin-bottom:20px;">${sectionTitle('Skills')}${skillPills(d.skills)}</div>` : ''}
+                            ${hasContent(d.education, 'degree') ? `<div style="margin-bottom:20px;">${sectionTitle('Education')}${d.education.map(eduEntry).join('')}</div>` : ''}
+                            ${hasCert ? `<div style="margin-bottom:20px;">${sectionTitle('Certifications')}${certList(d.certifications)}</div>` : ''}
+                            ${hasLang ? `<div>${sectionTitle('Languages')}${langList(d.languages)}</div>` : ''}
+                        </div>
+                    </div>
+                </div>`;
+        }
+
+        function renderTimeline(d, hasProj, hasCert, hasLang) {
+            const exp = (d.experience || []).filter(e => e.role || e.company);
+            return `<div style="padding:50px 56px;">
+                    <div style="border-left:4px solid var(--tc-accent);padding-left:18px;margin-bottom:22px;">
+                        <div class="rt-name" style="font-size:28px;">${esc(d.personal.fullName) || 'Your Name'}</div>
+                        <div class="rt-title" style="font-size:14px;margin-top:3px;">${esc(d.personal.jobTitle) || 'Your Job Title'}</div>
+                        <div class="rt-contact" style="font-size:12px;margin-top:8px;">${esc(contactParts(d.personal).join('   ·   '))}</div>
+                    </div>
+                    ${d.summary ? `<div style="margin-bottom:22px;">${sectionTitle('Summary')}<p style="font-size:13.5px;line-height:1.6;">${esc(d.summary)}</p></div>` : ''}
+                    ${exp.length ? `<div style="margin-bottom:22px;">${sectionTitle('Experience')}
+                        <div style="position:relative;padding-left:20px;border-left:2px solid #e7e2d8;">
+                        ${exp.map(e => `<div style="position:relative;margin-bottom:18px;">
+                            <div style="position:absolute;left:-26px;top:4px;width:10px;height:10px;border-radius:50%;background:var(--tc-accent);"></div>
+                            <div class="rt-dates" style="font-size:11.5px;">${esc(e.startDate)}${e.startDate || e.endDate ? ' – ' : ''}${e.current ? 'Present' : esc(e.endDate)}</div>
+                            <div style="margin-top:2px;"><span class="rt-role">${esc(e.role) || 'Role title'}</span>${e.company ? ` <span class="rt-org">— ${esc(e.company)}</span>` : ''}</div>
+                            ${(e.bullets || []).filter(b => b.trim()).length ? `<ul class="rt-bullets" style="margin-top:4px;">${e.bullets.filter(b => b.trim()).map(b => `<li>${esc(b)}</li>`).join('')}</ul>` : ''}
+                        </div>`).join('')}
+                        </div></div>`: ''}
+                    ${hasContent(d.education, 'degree') ? `<div style="margin-bottom:20px;">${sectionTitle('Education')}${d.education.map(eduEntry).join('')}</div>` : ''}
+                    ${d.skills.length ? `<div style="margin-bottom:20px;">${sectionTitle('Skills')}${skillPills(d.skills)}</div>` : ''}
+                    ${hasProj ? `<div style="margin-bottom:20px;">${sectionTitle('Projects')}${d.projects.map(projEntry).join('')}</div>` : ''}
+                    ${hasCert ? `<div>${sectionTitle('Certifications')}${certList(d.certifications)}</div>` : ''}
+                </div>`;
+        }
+
+        function renderCompact(d, hasProj, hasCert, hasLang) {
+            return `<div style="padding:36px 44px;font-size:12.5px;">
+                    <div style="display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.5px solid var(--tc-primary);padding-bottom:10px;margin-bottom:16px;flex-wrap:wrap;">
+                        <div>
+                            <span class="rt-name" style="font-size:22px;">${esc(d.personal.fullName) || 'Your Name'}</span>
+                            <span class="rt-title" style="font-size:13px;margin-left:10px;">${esc(d.personal.jobTitle) || 'Your Job Title'}</span>
+                        </div>
+                        <div class="rt-contact" style="font-size:11px;">${esc(contactParts(d.personal).join(' · '))}</div>
+                    </div>
+                    ${d.summary ? `<div style="margin-bottom:14px;">${sectionTitle('Summary', ';font-size:11px;')}<p style="line-height:1.55;">${esc(d.summary)}</p></div>` : ''}
+                    ${hasContent(d.experience, 'role') ? `<div style="margin-bottom:14px;">${sectionTitle('Experience', ';font-size:11px;')}${d.experience.map(e => expEntry(e, true)).join('')}</div>` : ''}
+                    ${hasContent(d.education, 'degree') ? `<div style="margin-bottom:14px;">${sectionTitle('Education', ';font-size:11px;')}${d.education.map(eduEntry).join('')}</div>` : ''}
+                    <div style="display:flex;gap:30px;flex-wrap:wrap;">
+                        ${d.skills.length ? `<div style="flex:1;min-width:180px;">${sectionTitle('Skills', ';font-size:11px;')}<p>${skillPlain(d.skills)}</p></div>` : ''}
+                        ${hasCert ? `<div style="flex:1;min-width:180px;">${sectionTitle('Certifications', ';font-size:11px;')}${certList(d.certifications)}</div>` : ''}
+                        ${hasLang ? `<div style="flex:1;min-width:140px;">${sectionTitle('Languages', ';font-size:11px;')}${langList(d.languages)}</div>` : ''}
+                    </div>
+                    ${hasProj ? `<div style="margin-top:14px;">${sectionTitle('Projects', ';font-size:11px;')}${d.projects.map(projEntry).join('')}</div>` : ''}
+                </div>`;
+        }
+
+        function renderElegant(d, hasProj, hasCert, hasLang) {
+            return `<div style="padding:50px 54px 50px 66px;position:relative;">
+                    <div style="position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--tc-accent);"></div>
+                    <div style="margin-bottom:22px;">
+                        <div class="rt-name" style="font-size:27px;letter-spacing:0.02em;">${esc(d.personal.fullName) || 'Your Name'}</div>
+                        <div style="font-style:italic;color:var(--tc-accent);font-size:14px;margin-top:5px;">${esc(d.personal.jobTitle) || 'Your Job Title'}</div>
+                        <div class="rt-contact" style="font-size:12px;margin-top:9px;">${esc(contactParts(d.personal).join('   ·   '))}</div>
+                    </div>
+                    ${d.summary ? `<div style="margin-bottom:20px;">${sectionTitle('Summary')}<p style="font-size:13.5px;line-height:1.65;">${esc(d.summary)}</p></div>` : ''}
+                    ${hasContent(d.experience, 'role') ? `<div style="margin-bottom:20px;">${sectionTitle('Experience')}${d.experience.map(e => expEntry(e)).join('')}</div>` : ''}
+                    ${hasContent(d.education, 'degree') ? `<div style="margin-bottom:20px;">${sectionTitle('Education')}${d.education.map(eduEntry).join('')}</div>` : ''}
+                    ${d.skills.length ? `<div style="margin-bottom:20px;">${sectionTitle('Skills')}<p style="font-size:13.5px;">${skillPlain(d.skills)}</p></div>` : ''}
+                    ${hasProj ? `<div style="margin-bottom:20px;">${sectionTitle('Projects')}${d.projects.map(projEntry).join('')}</div>` : ''}
+                    ${hasCert ? `<div>${sectionTitle('Certifications')}${certList(d.certifications)}</div>` : ''}
+                </div>`;
+        }
+
+        const LAYOUT_RENDERERS = {
+            classic: renderClassic, sidebar: renderSidebar, twocolumn: renderTwocolumn,
+            timeline: renderTimeline, compact: renderCompact, elegant: renderElegant
+        };
+
+        function renderResumeHTML(tpl, d) {
+            const hasProj = hasContent(d.projects, 'name');
+            const hasCert = hasContent(d.certifications, 'name');
+            const hasLang = hasContent(d.languages, 'name');
+            const inner = LAYOUT_RENDERERS[tpl.layout.id](d, hasProj, hasCert, hasLang);
+            return `<div class="rt" style="${themeVars(tpl)}">${inner}</div>`;
+        }
+
+        /* =========================================================
+           PAGE ROUTING
+           ========================================================= */
+        function showPage(id) {
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+            document.getElementById('page-' + id).classList.add('active');
+            document.querySelectorAll('.nav-links button[data-nav]').forEach(b => b.classList.toggle('active', b
+                .dataset.nav === id));
+            document.querySelector('.nav-links').classList.remove('open');
+            window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
+            if (id === 'builder') renderBuilder();
+        }
+
+        /* =========================================================
+           TEMPLATES GALLERY
+           ========================================================= */
+        function makeThumb(tpl) {
+            return `<div class="tpl-thumb"><div class="tpl-thumb-inner">${renderResumeHTML(tpl, SAMPLE_DATA)}</div><span class="tpl-badge">${tpl.layout.ats}</span></div>`;
+        }
+
+        let currentFilter = 'All';
+
+        function renderTemplatesPage() {
+            const filterRow = document.getElementById('filter-row');
+            const cats = ['All', 'ATS Optimized', 'ATS Friendly', 'Visual Impact'];
+            filterRow.innerHTML = cats.map(c =>
+                `<button class="filter-chip ${c === currentFilter ? 'active' : ''}" onclick="setFilter('${c}')" role="tab" aria-selected="${c === currentFilter}">${c}</button>`
+            ).join('');
+
+            const grid = document.getElementById('template-grid');
+            const list = currentFilter === 'All' ? TEMPLATES : TEMPLATES.filter(t => t.layout.ats === currentFilter);
+            grid.innerHTML = list.map(tpl => `
+                    <div class="tpl-card">
+                        ${makeThumb(tpl)}
+                        <div class="tpl-meta">
+                            <h4>${tpl.name}</h4>
+                            <span>${tpl.layout.tagline}</span>
+                            <button class="btn btn-primary btn-sm btn-block" onclick="selectTemplate('${tpl.id}')">Use this template</button>
+                        </div>
+                    </div>
+                `).join('');
+        }
+
+        function setFilter(c) {
+            currentFilter = c;
+            renderTemplatesPage();
+        }
+
+        function selectTemplate(id) {
+            selectedTemplateId = id;
+            showPage('builder');
+        }
+
+        function renderHomeStrip() {
+            const strip = document.getElementById('home-strip');
+            const subset = TEMPLATES.filter((t, i) => i % 2 === 0).slice(0, 15);
+            const cards = subset.map(tpl =>
+                `<div class="strip-card tpl-card">${makeThumb(tpl)}<div class="tpl-meta" style="padding:10px 12px;"><h4 style="font-size:12.5px;">${tpl.name}</h4></div></div>`
+            ).join('');
+            strip.innerHTML = cards + cards;
+        }
+
+        /* =========================================================
+           BUILDER — FORM + LIVE PREVIEW
+           ========================================================= */
+        function renderBuilder() {
+            const emptyForm = document.getElementById('builder-form-empty');
+            const form = document.getElementById('builder-form');
+            const previewPane = document.getElementById('builder-preview-pane');
+            const previewEmpty = document.getElementById('builder-preview-empty');
+
+            if (!selectedTemplateId) {
+                emptyForm.style.display = 'block';
+                form.style.display = 'none';
+                previewPane.style.display = 'none';
+                previewEmpty.style.display = 'flex';
+                return;
+            }
+            emptyForm.style.display = 'none';
+            form.style.display = 'block';
+            previewPane.style.display = 'flex';
+            previewEmpty.style.display = 'none';
+
+            renderBuilderForm();
+            renderPreview();
+        }
+
+        function currentTpl() { return TEMPLATES.find(t => t.id === selectedTemplateId); }
+
+        function renderPreview() {
+            const tpl = currentTpl();
+            if (!tpl) return;
+            document.getElementById('active-tpl-name').textContent = tpl.name;
+            document.getElementById('resume-paper').innerHTML = renderResumeHTML(tpl, resumeData);
+        }
+
+        function computeChecklist(d) {
+            const totalBullets = d.experience.reduce((n, e) => n + (e.bullets || []).filter(b => b.trim()).length, 0);
+            return [
+                { label: 'Full name added', done: !!d.personal.fullName.trim() },
+                { label: 'Job title added', done: !!d.personal.jobTitle.trim() },
+                { label: 'Email & phone added', done: !!d.personal.email.trim() && !!d.personal.phone.trim() },
+                { label: 'Summary is at least 40 characters', done: d.summary.trim().length >= 40 },
+                {
+                    label: 'At least one work experience', done: d.experience.some(e => e.role.trim() && e.company
+                        .trim())
+                },
+                { label: 'At least 3 achievement bullets', done: totalBullets >= 3 },
+                { label: 'At least 3 skills listed', done: d.skills.filter(s => s.trim()).length >= 3 },
+                { label: 'Education added', done: d.education.some(e => e.degree.trim()) },
+            ];
+        }
+
+        function accHTML(id, title, bodyHTML, openDefault) {
+            return `<div class="acc ${openDefault ? 'open' : ''}" id="acc-${id}">
+                    <button class="acc-head" onclick="toggleAcc('${id}')"><span>${title}</span><span class="chev">▾</span></button>
+                    <div class="acc-body">${bodyHTML}</div>
+                </div>`;
+        }
+
+        function toggleAcc(id) { document.getElementById('acc-' + id).classList.toggle('open'); }
+
+        function renderBuilderForm() {
+            const d = resumeData;
+            const checklist = computeChecklist(d);
+            const checklistHTML =
+                `<div class="checklist"><h5>🧪 Recruiter-readiness check</h5>${checklist.map(c => `<div class="chk-item ${c.done ? 'done' : ''}"><span class="chk-dot"></span>${c.label}</div>`).join('')}</div>`;
+
+            const personalHTML = `
+                    <div class="field"><label for="fullName">Full name</label><input id="fullName" value="${esc(d.personal.fullName)}" oninput="updatePersonal('fullName',this.value)" placeholder="Aiden Cole"></div>
+                    <div class="field"><label for="jobTitle">Job title</label><input id="jobTitle" value="${esc(d.personal.jobTitle)}" oninput="updatePersonal('jobTitle',this.value)" placeholder="Senior Product Manager"></div>
+                    <div class="field-row">
+                        <div class="field"><label for="email">Email</label><input id="email" value="${esc(d.personal.email)}" oninput="updatePersonal('email',this.value)" placeholder="you@email.com"></div>
+                        <div class="field"><label for="phone">Phone</label><input id="phone" value="${esc(d.personal.phone)}" oninput="updatePersonal('phone',this.value)" placeholder="(555) 000-0000"></div>
+                    </div>
+                    <div class="field-row">
+                        <div class="field"><label for="location">Location</label><input id="location" value="${esc(d.personal.location)}" oninput="updatePersonal('location',this.value)" placeholder="Austin, TX"></div>
+                        <div class="field"><label for="linkedin">LinkedIn</label><input id="linkedin" value="${esc(d.personal.linkedin)}" oninput="updatePersonal('linkedin',this.value)" placeholder="linkedin.com/in/you"></div>
+                    </div>
+                    <div class="field"><label for="website">Website / Portfolio</label><input id="website" value="${esc(d.personal.website)}" oninput="updatePersonal('website',this.value)" placeholder="yourname.com"></div>
+                `;
+
+            const summaryHTML =
+                `<div class="field"><label for="summary">Professional summary</label><textarea id="summary" rows="4" oninput="updateSummary(this.value)" placeholder="2-3 sentences on your experience, strengths, and what you're aiming for next.">${esc(d.summary)}</textarea></div>`;
+
+            const expHTML = d.experience.map((e, i) => `
+                    <div class="repeat-item">
+                        ${d.experience.length > 1 ? `<button class="rm-btn" onclick="removeExperience(${i})" aria-label="Remove experience entry">Remove</button>` : ''}
+                        <div class="field"><label for="expRole${i}">Role</label><input id="expRole${i}" value="${esc(e.role)}" oninput="updateExpField(${i},'role',this.value)" placeholder="Senior Product Manager"></div>
+                        <div class="field-row">
+                            <div class="field"><label for="expCompany${i}">Company</label><input id="expCompany${i}" value="${esc(e.company)}" oninput="updateExpField(${i},'company',this.value)" placeholder="Company name"></div>
+                            <div class="field"><label for="expLocation${i}">Location</label><input id="expLocation${i}" value="${esc(e.location)}" oninput="updateExpField(${i},'location',this.value)" placeholder="City, State"></div>
+                        </div>
+                        <div class="field-row">
+                            <div class="field"><label for="expStart${i}">Start date</label><input id="expStart${i}" value="${esc(e.startDate)}" oninput="updateExpField(${i},'startDate',this.value)" placeholder="Jan 2022"></div>
+                            <div class="field"><label for="expEnd${i}">End date</label><input id="expEnd${i}" value="${esc(e.endDate)}" oninput="updateExpField(${i},'endDate',this.value)" placeholder="Present" ${e.current ? 'disabled' : ''}></div>
+                        </div>
+                        <div class="field" style="display:flex;align-items:center;gap:8px;">
+                            <input type="checkbox" id="expCurrent${i}" style="width:auto;" ${e.current ? 'checked' : ''} onchange="updateExpField(${i},'current',this.checked)"> <label for="expCurrent${i}" style="margin:0;">I currently work here</label>
+                        </div>
+                        <div class="field"><label for="expBullets${i}">Achievements (one per line — start with an action verb)</label><textarea id="expBullets${i}" rows="4" oninput="updateExpBullets(${i},this.value)" placeholder="Led redesign of onboarding flow, lifting activation 41% → 63%">${esc((e.bullets || []).join('\\n'))}</textarea></div>
+                    </div>`).join('') +
+                `<button class="add-btn" onclick="addExperience()">+ Add another position</button>`;
+
+            const eduHTML = d.education.map((ed, i) => `
+                    <div class="repeat-item">
+                        ${d.education.length > 1 ? `<button class="rm-btn" onclick="removeEducation(${i})" aria-label="Remove education entry">Remove</button>` : ''}
+                        <div class="field"><label for="eduDegree${i}">Degree</label><input id="eduDegree${i}" value="${esc(ed.degree)}" oninput="updateEduField(${i},'degree',this.value)" placeholder="B.S. in Computer Science"></div>
+                        <div class="field-row">
+                            <div class="field"><label for="eduSchool${i}">School</label><input id="eduSchool${i}" value="${esc(ed.school)}" oninput="updateEduField(${i},'school',this.value)" placeholder="University name"></div>
+                            <div class="field"><label for="eduLocation${i}">Location</label><input id="eduLocation${i}" value="${esc(ed.location)}" oninput="updateEduField(${i},'location',this.value)" placeholder="City, State"></div>
+                        </div>
+                        <div class="field-row">
+                            <div class="field"><label for="eduStart${i}">Start date</label><input id="eduStart${i}" value="${esc(ed.startDate)}" oninput="updateEduField(${i},'startDate',this.value)" placeholder="2015"></div>
+                            <div class="field"><label for="eduEnd${i}">End date</label><input id="eduEnd${i}" value="${esc(ed.endDate)}" oninput="updateEduField(${i},'endDate',this.value)" placeholder="2019"></div>
+                        </div>
+                        <div class="field"><label for="eduDetails${i}">Details (optional)</label><input id="eduDetails${i}" value="${esc(ed.details)}" oninput="updateEduField(${i},'details',this.value)" placeholder="Honors, GPA, relevant coursework"></div>
+                    </div>`).join('') +
+                `<button class="add-btn" onclick="addEducation()">+ Add another school</button>`;
+
+            const skillsHTML =
+                `<div class="field"><label for="skills">Skills (comma-separated)</label><textarea id="skills" rows="3" oninput="updateSkills(this.value)" placeholder="Product Strategy, SQL, Figma, A/B Testing">${esc(d.skills.join(', '))}</textarea></div>`;
+
+            const projHTML = d.projects.map((pr, i) => `
+                    <div class="repeat-item">
+                        <button class="rm-btn" onclick="removeProject(${i})" aria-label="Remove project entry">Remove</button>
+                        <div class="field"><label for="projName${i}">Project name</label><input id="projName${i}" value="${esc(pr.name)}" oninput="updateProjField(${i},'name',this.value)"></div>
+                        <div class="field"><label for="projDesc${i}">Description</label><textarea id="projDesc${i}" rows="2" oninput="updateProjField(${i},'description',this.value)">${esc(pr.description)}</textarea></div>
+                        <div class="field"><label for="projLink${i}">Link (optional)</label><input id="projLink${i}" value="${esc(pr.link)}" oninput="updateProjField(${i},'link',this.value)"></div>
+                    </div>`).join('') +
+                `<button class="add-btn" onclick="addProject()">+ Add a project</button>`;
+
+            const certHTML = d.certifications.map((c, i) => `
+                    <div class="repeat-item">
+                        <button class="rm-btn" onclick="removeCertification(${i})" aria-label="Remove certification entry">Remove</button>
+                        <div class="field-row">
+                            <div class="field"><label for="certName${i}">Certification</label><input id="certName${i}" value="${esc(c.name)}" oninput="updateCertField(${i},'name',this.value)"></div>
+                            <div class="field"><label for="certIssuer${i}">Issuer</label><input id="certIssuer${i}" value="${esc(c.issuer)}" oninput="updateCertField(${i},'issuer',this.value)"></div>
+                        </div>
+                        <div class="field"><label for="certDate${i}">Date</label><input id="certDate${i}" value="${esc(c.date)}" oninput="updateCertField(${i},'date',this.value)"></div>
+                    </div>`).join('') +
+                `<button class="add-btn" onclick="addCertification()">+ Add a certification</button>`;
+
+            const langHTML = d.languages.map((l, i) => `
+                    <div class="repeat-item">
+                        <button class="rm-btn" onclick="removeLanguage(${i})" aria-label="Remove language entry">Remove</button>
+                        <div class="field-row">
+                            <div class="field"><label for="langName${i}">Language</label><input id="langName${i}" value="${esc(l.name)}" oninput="updateLangField(${i},'name',this.value)"></div>
+                            <div class="field"><label for="langLevel${i}">Level</label>
+                                <select id="langLevel${i}" onchange="updateLangField(${i},'level',this.value)">
+                                    ${['Basic', 'Conversational', 'Fluent', 'Native'].map(lv => `<option ${l.level === lv ? 'selected' : ''}>${lv}</option>`).join('')}
+                                </select>
+                            </div>
+                        </div>
+                    </div>`).join('') +
+                `<button class="add-btn" onclick="addLanguage()">+ Add a language</button>`;
+
+            document.getElementById('builder-form').innerHTML = `
+                    ${checklistHTML}
+                    ${accHTML('personal', '1 · Personal details', personalHTML, true)}
+                    ${accHTML('summary', '2 · Professional summary', summaryHTML)}
+                    ${accHTML('experience', '3 · Work experience', expHTML)}
+                    ${accHTML('education', '4 · Education', eduHTML)}
+                    ${accHTML('skills', '5 · Skills', skillsHTML)}
+                    ${accHTML('projects', '6 · Projects (optional)', projHTML)}
+                    ${accHTML('certs', '7 · Certifications (optional)', certHTML)}
+                    ${accHTML('langs', '8 · Languages (optional)', langHTML)}
+                `;
+        }
+
+        /* ---- field update handlers ---- */
+        function updatePersonal(field, val) {
+            resumeData.personal[field] = val;
+            renderPreview();
+            refreshChecklistOnly();
+        }
+
+        function updateSummary(val) {
+            resumeData.summary = val;
+            renderPreview();
+            refreshChecklistOnly();
+        }
+
+        function updateSkills(val) {
+            resumeData.skills = val.split(',').map(s => s.trim()).filter(Boolean);
+            renderPreview();
+            refreshChecklistOnly();
+        }
+
+        function updateExpField(i, field, val) {
+            resumeData.experience[i][field] = val; if (field === 'current' && val)
+                resumeData.experience[i].endDate = '';
+            renderPreview();
+            refreshChecklistOnly();
+        }
+
+        function updateExpBullets(i, val) {
+            resumeData.experience[i].bullets = val.split('\n');
+            renderPreview();
+            refreshChecklistOnly();
+        }
+
+        function addExperience() {
+            resumeData.experience.push({
+                role: '', company: '', location: '', startDate: '',
+                endDate: '', current: false, bullets: ['']
+            });
+            renderBuilderForm();
+            renderPreview();
+        }
+
+        function removeExperience(i) {
+            resumeData.experience.splice(i, 1);
+            renderBuilderForm();
+            renderPreview();
+        }
+
+        function updateEduField(i, field, val) {
+            resumeData.education[i][field] = val;
+            renderPreview();
+            refreshChecklistOnly();
+        }
+
+        function addEducation() {
+            resumeData.education.push({
+                degree: '', school: '', location: '', startDate: '',
+                endDate: '', details: ''
+            });
+            renderBuilderForm();
+            renderPreview();
+        }
+
+        function removeEducation(i) {
+            resumeData.education.splice(i, 1);
+            renderBuilderForm();
+            renderPreview();
+        }
+
+        function updateProjField(i, field, val) {
+            resumeData.projects[i][field] = val;
+            renderPreview();
+        }
+
+        function addProject() {
+            resumeData.projects.push({ name: '', description: '', link: '' });
+            renderBuilderForm();
+            renderPreview();
+        }
+
+        function removeProject(i) {
+            resumeData.projects.splice(i, 1);
+            renderBuilderForm();
+            renderPreview();
+        }
+
+        function updateCertField(i, field, val) {
+            resumeData.certifications[i][field] = val;
+            renderPreview();
+        }
+
+        function addCertification() {
+            resumeData.certifications.push({ name: '', issuer: '', date: '' });
+            renderBuilderForm();
+            renderPreview();
+        }
+
+        function removeCertification(i) {
+            resumeData.certifications.splice(i, 1);
+            renderBuilderForm();
+            renderPreview();
+        }
+
+        function updateLangField(i, field, val) {
+            resumeData.languages[i][field] = val;
+            renderPreview();
+        }
+
+        function addLanguage() {
+            resumeData.languages.push({ name: '', level: 'Conversational' });
+            renderBuilderForm();
+            renderPreview();
+        }
+
+        function removeLanguage(i) {
+            resumeData.languages.splice(i, 1);
+            renderBuilderForm();
+            renderPreview();
+        }
+
+        function refreshChecklistOnly() {
+            const box = document.querySelector('.checklist');
+            if (!box) return;
+            const checklist = computeChecklist(resumeData);
+            box.innerHTML =
+                `<h5>🧪 Recruiter-readiness check</h5>${checklist.map(c => `<div class="chk-item ${c.done ? 'done' : ''}"><span class="chk-dot"></span>${c.label}</div>`).join('')}`;
+        }
+
+        /* =========================================================
+           PDF DOWNLOAD — FIXED: no blank pages, reliable
+           ========================================================= */
+        const PDF_PAGE_W = 816;
+        const PDF_PAGE_H = 1056;
+
+        function downloadResumePdf(ev) {
+            const tpl = currentTpl();
+            if (!tpl) {
+                alert('Please select a template first.');
+                return;
+            }
+
+            // Get the button that was clicked
+            let btn = (ev && ev.target) ? ev.target.closest('button') : null;
+            if (!btn) btn = document.querySelector('.builder-topbar .btn-primary');
+
+            const original = document.getElementById('resume-paper');
+            if (!original) {
+                if (btn) {
+                    btn.disabled = false;
+                    btn.textContent = '⬇ Download PDF';
+                }
+                alert('Resume preview not found.');
+                return;
+            }
+
+            // Disable button and show preparing state
+            if (btn) {
+                btn.disabled = true;
+                btn.textContent = 'Preparing PDF…';
+            }
+
+            // Clone the resume paper, remove any transforms and scaling
+            const clone = original.cloneNode(true);
+            clone.style.transform = 'none';
+            clone.style.width = PDF_PAGE_W + 'px';
+            clone.style.height = 'auto';
+            clone.style.minHeight = '0';
+            clone.style.margin = '0';
+            clone.style.padding = '0';
+            clone.style.boxSizing = 'border-box';
+
+            // Place clone off-screen to capture
+            const container = document.createElement('div');
+            container.style.position = 'absolute';
+            container.style.left = '-9999px';
+            container.style.top = '0';
+            container.style.background = '#ffffff';
+            container.style.padding = '0';
+            container.style.margin = '0';
+            container.style.boxSizing = 'border-box';
+            container.style.overflow = 'visible';
+            container.appendChild(clone);
+            document.body.appendChild(container);
+
+            // Wait for layout then capture
+            requestAnimationFrame(() => {
+                const naturalHeight = clone.scrollHeight;
+
+                // Determine scale to fit one letter page
+                let scale = 1;
+                if (naturalHeight > PDF_PAGE_H) {
+                    scale = PDF_PAGE_H / naturalHeight;
+                    clone.style.transformOrigin = 'top left';
+                    clone.style.transform = 'scale(' + scale + ')';
+                    // Adjust container size to scaled content
+                    container.style.width = PDF_PAGE_W * scale + 'px';
+                    container.style.height = naturalHeight * scale + 'px';
+                } else {
+                    container.style.width = PDF_PAGE_W + 'px';
+                    container.style.height = naturalHeight + 'px';
+                }
+
+                // Generate filename
+                const name = (resumeData.personal.fullName || 'resume').trim().replace(/[^a-z0-9]+/gi, '-').toLowerCase() ||
+                    'resume';
+
+                // Use html2canvas to capture the container
+                html2canvas(container, {
+                    scale: 2,
+                    useCORS: true,
+                    backgroundColor: '#ffffff',
+                    logging: false,
+                    width: container.scrollWidth,
+                    height: container.scrollHeight,
+                }).then(canvas => {
+                    // Create PDF with jsPDF
+                    const { jsPDF } = window.jspdf;
+                    const pdf = new jsPDF({ unit: 'in', format: 'letter', orientation: 'portrait' });
+                    const imgData = canvas.toDataURL('image/jpeg', 0.98);
+
+                    // Add image to fit the page
+                    const pdfWidth = 8.5;
+                    const pdfHeight = 11;
+                    const imgWidth = canvas.width / 2; // because scale=2
+                    const imgHeight = canvas.height / 2;
+                    let finalWidth = pdfWidth;
+                    let finalHeight = (imgHeight / imgWidth) * pdfWidth;
+
+                    if (finalHeight > pdfHeight) {
+                        finalHeight = pdfHeight;
+                        finalWidth = (imgWidth / imgHeight) * pdfHeight;
+                    }
+
+                    // Center on page
+                    const x = (pdfWidth - finalWidth) / 2;
+                    const y = (pdfHeight - finalHeight) / 2;
+
+                    pdf.addImage(imgData, 'JPEG', x, y, finalWidth, finalHeight);
+                    pdf.save(name + '-catalyst-resume.pdf');
+
+                    // Cleanup
+                    document.body.removeChild(container);
+                    if (btn) {
+                        btn.disabled = false;
+                        btn.textContent = '⬇ Download PDF';
+                    }
+                }).catch(err => {
+                    console.error('PDF export error:', err);
+                    document.body.removeChild(container);
+                    if (btn) {
+                        btn.disabled = false;
+                        btn.textContent = '⬇ Download PDF';
+                    }
+                    alert('PDF export failed. Please check your internet connection and try again.');
+                });
+            });
+        }
+
+        /* =========================================================
+            CONTACT FORM — sends to your backend server
+            ========================================================= */
+        function submitContact(ev) {
+            ev.preventDefault();
+            const form = ev.target;
+            const btn = document.getElementById('contactSubmitBtn');
+            const successMsg = document.getElementById('contact-success');
+
+            // Collect form data
+            const name = form.querySelector('input[name="name"]').value;
+            const email = form.querySelector('input[name="email"]').value;
+            const message = form.querySelector('textarea[name="message"]').value;
+
+            // Show loading state
+            const originalText = btn.textContent;
+            btn.textContent = 'Sending...';
+            btn.disabled = true;
+            successMsg.classList.remove('show');
+
+            // Send to your backend
+            fetch('/api/send-email', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ name, email, message }),
+            })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success) {
+                        successMsg.classList.add('show');
+                        form.reset();
+                        setTimeout(() => successMsg.classList.remove('show'), 6000);
+                    } else {
+                        alert('Error: ' + data.error);
+                    }
+                })
+                .catch(error => {
+                    console.error('Contact error:', error);
+                    alert('Could not connect to the server. Make sure it is running.');
+                })
+                .finally(() => {
+                    btn.textContent = originalText;
+                    btn.disabled = false;
+                });
+
+            return false;
+        }
+
+        /* =========================================================
+           BLOG
+           ========================================================= */
+        const BLOG_POSTS = [
+            {
+                slug: 'ats-explained', tag: 'ATS', title: 'What Actually Happens When Your Resume Hits an ATS',
+                excerpt: 'A plain-language walkthrough of how applicant tracking systems parse, score, and rank your resume before a human ever sees it.',
+                content: `<p>An applicant tracking system, or ATS, is software that most mid-size and large companies use to collect and organize job applications. The name makes it sound like a gatekeeper designed to reject people, but its real job is simpler: turn a pile of resumes into a searchable, sortable database for a recruiter.</p>
+                    <h3>Parsing comes first</h3>
+                    <p>When you submit a resume, the ATS extracts text and tries to sort it into fields — name, contact info, job titles, dates, skills. This works best when your resume uses standard section headings and a single-column layout. Elaborate graphics, text boxes, and multi-column tables can scramble that extraction, which is why our ATS-optimized templates stick to a clean, linear structure.</p>
+                    <h3>Keyword matching comes second</h3>
+                    <p>Recruiters often search the ATS database using keywords from the job description. If your resume doesn't contain the specific tools, titles, or skills mentioned in the posting, it may not surface in that search — even if you're qualified. Mirror the language of the job posting where it's honest to do so.</p>
+                    <h3>A human still makes the call</h3>
+                    <p>The ATS rarely rejects candidates outright. In most companies, it organizes applications for a recruiter who still reads and decides. Your job is to make sure your resume is both parseable by the software and compelling to the person reading it next.</p>`
+            },
+            {
+                slug: 'six-second-test', tag: 'Recruiting', title: 'The Six-Second Test: How Recruiters Really Scan Your Resume',
+                excerpt: 'Eye-tracking research on recruiter behavior suggests your resume has to communicate its headline story almost instantly. Here is how to design for that.',
+                content: `<p>Recruiters reviewing high volumes of applications develop a fast scanning pattern: name and title, most recent role, dates, and a quick pass down the page for keywords that match the job. If nothing lands in that first look, many resumes don't get a second one.</p>
+                    <h3>Design for the scan, not the read</h3>
+                    <p>This is why layout matters as much as content. A clear visual hierarchy — a bold name, an obvious job title, consistent date placement — lets a recruiter's eye find what it needs without hunting. Dense paragraphs of text work against you here; bullet points that lead with results work in your favor.</p>
+                    <h3>Put your strongest fact first</h3>
+                    <p>Whatever makes you a strong candidate for this specific role should appear in the top third of the page — in your title line, your summary, or your most recent role. Don't save your best material for page two.</p>
+                    <h3>Then reward the second look</h3>
+                    <p>Once you've earned a longer read, that's where nuance, specific metrics, and context should live. Structure your resume so both the six-second scan and the two-minute read tell a coherent, honest story.</p>`
+            },
+            {
+                slug: 'quantify-everything', tag: 'Writing', title: 'Quantify Everything: Turning Duties Into Achievements',
+                excerpt: 'The single highest-leverage edit you can make to a resume is replacing descriptions of duties with evidence of impact.',
+                content: `<p>"Responsible for managing a team" describes a duty. "Managed a team of 6 to deliver a product launch two weeks ahead of schedule" describes an achievement. The second version tells a recruiter what actually happened when you did the job — and that's what gets remembered.</p>
+                    <h3>Start with the result</h3>
+                    <p>For every bullet point, ask: what changed because I did this? Did a metric go up or down? Did a process get faster, cheaper, or more reliable? If you don't have an exact number, a reasonable estimate ("roughly 30%", "about 200 customers") is far more useful than no number at all.</p>
+                    <h3>Use the action–context–result shape</h3>
+                    <p>A reliable formula: start with a strong action verb, add just enough context to make the achievement legible, and end with the measurable result. "Redesigned the checkout flow across web and mobile, reducing cart abandonment by 18% in one quarter" follows this shape.</p>
+                    <h3>Don't inflate — clarify</h3>
+                    <p>Quantifying your work isn't about exaggeration. It's about making the real scope and outcome of your work legible to someone who has thirty seconds and no other context about your job.</p>`
+            },
+            {
+                slug: 'one-page-or-two', tag: 'Format', title: 'One Page or Two? A Practical Rule for Every Career Stage',
+                excerpt: 'The one-page rule is often treated as gospel. Here is a more useful way to decide.',
+                content: `<p>The advice to "keep it to one page" started as a reasonable default for early-career candidates, but it isn't a universal rule. The better question is: does every line on this page earn its place?</p>
+                    <h3>Early career: one page, almost always</h3>
+                    <p>If you have fewer than 5-7 years of experience, a single, tightly edited page is usually enough to cover your relevant history without padding. Recruiters reviewing entry- and mid-level applications don't expect — or want — more.</p>
+                    <h3>Mid to senior career: let the content decide</h3>
+                    <p>With 8-15+ years of experience, especially across multiple relevant roles, a second page is often reasonable if it's full of genuinely relevant, differentiated achievements — not restated duties or older roles with diminishing relevance.</p>
+                    <h3>The real test</h3>
+                    <p>Read your resume as if you were the recruiter. If a line doesn't help someone decide to interview you for this specific role, cut it — regardless of how many pages you end up with.</p>`
+            },
+            {
+                slug: 'choosing-a-template', tag: 'Design', title: 'Choosing the Right Template for Your Industry',
+                excerpt: "A creative-director resume and a financial-analyst resume shouldn't look the same. Here is how to match template to context.",
+                content: `<p>Template choice is a signal before a single word is read. It tells the reader something about how you present yourself professionally — so it's worth choosing on purpose rather than by default.</p>
+                    <h3>Conservative fields: choose clarity over flourish</h3>
+                    <p>Finance, law, government, and similar fields tend to reward templates that look closest to a traditional document — a single column, minimal color, standard fonts. Our Meridian and Ledger layouts are built for this.</p>
+                    <h3>Creative and design-adjacent fields: some visual identity is expected</h3>
+                    <p>In design, marketing, and some product roles, a resume with a stronger visual point of view — like our Ascent or Beacon layouts — can work in your favor, as long as it stays legible and organized.</p>
+                    <h3>When in doubt, default to ATS-safe</h3>
+                    <p>If you're applying broadly, or through large companies with strict ATS pipelines, an ATS-optimized layout is the safer default. You can always tailor the visual template to the specific employer later.</p>`
+            },
+            {
+                slug: 'cover-letters-2026', tag: 'Strategy', title: 'Cover Letters in 2026: Still Worth Writing?',
+                excerpt: 'Fewer companies require them, but a well-targeted cover letter can still do something a resume cannot.',
+                content: `<p>Many applications no longer require a cover letter, and plenty of recruiters admit they skip them. So why write one at all?</p>
+                    <h3>What a resume can't do</h3>
+                    <p>A resume documents what you did. A cover letter can explain why you want this role, at this company, right now — context a list of bullet points can't carry on its own.</p>
+                    <h3>Write it only when it adds something new</h3>
+                    <p>A cover letter that repeats your resume in paragraph form wastes a reader's time. Write one only when you have a genuine, specific reason for applying that isn't obvious from your resume alone — a connection to the company's mission, a specific problem you're excited to work on, a career pivot that needs a sentence of context.</p>
+                    <h3>Keep it short</h3>
+                    <p>Three short paragraphs is plenty: why this role, why you're a strong fit, and a clear, confident close. Treat it as a supplement to a strong resume, not a substitute for one.</p>`
+            }
+        ];
+
+        function renderBlogGrid() {
+            const grid = document.getElementById('blog-grid');
+            grid.innerHTML = BLOG_POSTS.map(p => `
+                    <div class="blog-card">
+                        <div class="blog-cover"><span>${p.tag.toUpperCase()}</span></div>
+                        <div class="blog-body">
+                            <h3>${p.title}</h3>
+                            <p>${p.excerpt}</p>
+                            <a class="read-more" onclick="openArticle('${p.slug}')">Read article →</a>
+                        </div>
+                    </div>`).join('');
+        }
+
+        function openArticle(slug) {
+            const post = BLOG_POSTS.find(p => p.slug === slug);
+            if (!post) return;
+            document.getElementById('article-content').innerHTML = `
+                    <span class="eyebrow"><span class="dot"></span>${post.tag.toUpperCase()}</span>
+                    <h1 id="article-heading">${post.title}</h1>
+                    <div class="article-meta">Catalyst Resume Journal</div>
+                    <div class="article-body">${post.content}</div>
+                    <div style="margin-top:40px;"><button class="btn btn-outline" onclick="showPage('blog')">← Back to all articles</button></div>
+                `;
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+            document.getElementById('page-article').classList.add('active');
+            window.scrollTo(0, 0);
+        }
+
+        /* =========================================================
+           INIT
+           ========================================================= */
+        document.addEventListener('DOMContentLoaded', function () {
+            renderHomeStrip();
+            renderTemplatesPage();
+            renderBlogGrid();
+            showPage('home');
+        });
+    </script>
+</body>
+
+</html>

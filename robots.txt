@@ -1,0 +1,15 @@
+# robots.txt for Catalyst Resume
+# https://catalystresume.vercel.app/robots.txt
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://catalystresume.vercel.app/sitemap.xml
+
+# Disallow admin or private areas (if any)
+# Disallow: /admin/
+# Disallow: /private/
+
+# Crawl-delay for heavy sites (optional)
+# Crawl-delay: 1
