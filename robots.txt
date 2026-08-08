@@ -1,11 +1,11 @@
 # robots.txt for Catalyst Resume
-# https://catalystresume.vercel.app/robots.txt
+# https://www.catalystresume.com.pk/robots.txt
 
 User-agent: *
 Allow: /
 
 # Sitemap location
-Sitemap: https://catalystresume.vercel.app/sitemap.xml
+Sitemap: https://www.catalystresume.com.pk/sitemap.xml
 
 # Disallow admin or private areas (if any)
 # Disallow: /admin/
